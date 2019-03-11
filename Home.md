@@ -12,8 +12,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Operation instructions](#Operation)  
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
-- [What results can you expect?](#expect)
-- [How to use Bat File](#Bat)   
+- [What results can you expect?](#expect)  
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
@@ -64,11 +63,10 @@ The extension will work at application level (after all analyzers)
 
 This extension contains a set of rules which will be run against the Schema of an application and the output will be captured in dashboard.
 
-
-
 <a name="List Of Rules"></a>
-Avoid Using COM Components
-
+Avoid Using COM Components: search for below strings and any file having these strings would be violations to the rule ‘Avoid using COM components’
+1. Look in source code for ComImport(
+2.Look in Source code for Using System.Runtime.IntropServices
 
 <a name="KnownIssues"></a>
 ## Known issues
@@ -80,7 +78,7 @@ add any if known enhancement
 
 <a name="VR"></a>
 ## Versions
-Version 1.0.1 
+Version 1.0.0 
 
 <a name="RN"></a>
 ##  Release Notes
